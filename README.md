@@ -28,28 +28,15 @@ Git | GitHub | Figma | Android Studio | VS Code
 
 ---
 
-### 📊 GitHub Stats
-
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=AnuragNishad12&show_icons=true&theme=tokyonight)
-
----
-
 ### 🔥 GitHub Streak
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=AnuragNishad12&theme=tokyonight)
 
 ---
 
-### 📈 Top Languages
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AnuragNishad12&layout=compact&theme=tokyonight)
-
----
-
 ### 🌍 Connect With Me
 
-LinkedIn: (Add your LinkedIn)  
-Portfolio: (Add your website)
+LinkedIn: ([https://www.linkedin.com/in/anuragnishad12/])
 
 ---
 
